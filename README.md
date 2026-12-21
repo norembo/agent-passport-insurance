@@ -10,3 +10,5 @@ Network: https://passport.fixa.lt/network
 
 Licensed insurers take the risk; Agent Passport sells risk scoring.
 Contact: thinker-holdups-6n@icloud.com
+
+LinkedIn: https://www.linkedin.com/company/agent-passport-fixa/
